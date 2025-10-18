@@ -1,0 +1,169 @@
+[
+    {
+        "id": "svc_001",
+        "name": "Hope Health Clinic",
+        "type": "Healthcare",
+        "city": "Nairobi",
+        "county": "Nairobi",
+        "accessibility_rating": 4.8,
+        "features": [
+            "wheelchair_accessible",
+            "sign_language_support",
+            "accessible_parking",
+            "braille_signage"
+        ],
+        "address": "Kenyatta Avenue, Nairobi CBD",
+        "contact": "+254 700 123 456",
+        "description": "Comprehensive healthcare facility with full accessibility features for PWDs."
+    },
+    {
+        "id": "svc_002",
+        "name": "Empower Jobs Hub",
+        "type": "Employment",
+        "city": "Kisumu",
+        "county": "Kisumu",
+        "accessibility_rating": 4.5,
+        "features": [
+            "remote_friendly",
+            "visual_support_tools",
+            "flexible_hours",
+            "assistive_technology"
+        ],
+        "address": "Oginga Odinga Road, Kisumu",
+        "contact": "+254 701 234 567",
+        "description": "Job placement center specializing in employment opportunities for persons with disabilities."
+    },
+    {
+        "id": "svc_003",
+        "name": "Ace Mobility Services",
+        "type": "Transport",
+        "city": "Nairobi",
+        "county": "Nairobi",
+        "accessibility_rating": 4.9,
+        "features": [
+            "wheelchair_accessible_vehicles",
+            "trained_drivers",
+            "24_7_availability",
+            "mobile_app_booking"
+        ],
+        "address": "Multiple pickup points across Nairobi",
+        "contact": "+254 702 345 678",
+        "description": "Accessible ride-hailing service with specially adapted vehicles and trained assistance."
+    },
+    {
+        "id": "svc_004",
+        "name": "Inclusive Learning Centre",
+        "type": "Education",
+        "city": "Mombasa",
+        "county": "Mombasa",
+        "accessibility_rating": 4.6,
+        "features": [
+            "screen_reader_compatible",
+            "audio_textbooks",
+            "wheelchair_accessible",
+            "sign_language_interpreters"
+        ],
+        "address": "Nyali Road, Mombasa",
+        "contact": "+254 703 456 789",
+        "description": "Skills development and education programs designed for inclusive learning."
+    },
+    {
+        "id": "svc_005",
+        "name": "Access Tech Shop",
+        "type": "Marketplace",
+        "city": "Nairobi",
+        "county": "Nairobi",
+        "accessibility_rating": 4.7,
+        "features": [
+            "assistive_devices",
+            "wheelchair_accessible",
+            "expert_consultation",
+            "online_ordering"
+        ],
+        "address": "Westlands, Nairobi",
+        "contact": "+254 704 567 890",
+        "description": "Marketplace for assistive devices, mobility aids, and accessibility technology."
+    },
+    {
+        "id": "svc_006",
+        "name": "Wellness Care Clinic",
+        "type": "Healthcare",
+        "city": "Kisumu",
+        "county": "Kisumu",
+        "accessibility_rating": 4.4,
+        "features": [
+            "wheelchair_accessible",
+            "accessible_examination_rooms",
+            "hearing_loop_system"
+        ],
+        "address": "Jomo Kenyatta Highway, Kisumu",
+        "contact": "+254 705 678 901",
+        "description": "General healthcare with specialized accessibility accommodations."
+    },
+    {
+        "id": "svc_007",
+        "name": "TechAbility Hub",
+        "type": "Employment",
+        "city": "Nairobi",
+        "county": "Nairobi",
+        "accessibility_rating": 4.8,
+        "features": [
+            "remote_friendly",
+            "assistive_technology",
+            "flexible_hours",
+            "mentorship_programs"
+        ],
+        "address": "Upper Hill, Nairobi",
+        "contact": "+254 706 789 012",
+        "description": "Technology job placement and training center with full accessibility support."
+    },
+    {
+        "id": "svc_008",
+        "name": "SafeRide Accessible Transport",
+        "type": "Transport",
+        "city": "Mombasa",
+        "county": "Mombasa",
+        "accessibility_rating": 4.5,
+        "features": [
+            "wheelchair_accessible_vehicles",
+            "door_to_door_service",
+            "trained_drivers"
+        ],
+        "address": "Moi Avenue, Mombasa CBD",
+        "contact": "+254 707 890 123",
+        "description": "Reliable accessible transport service across Mombasa County."
+    },
+    {
+        "id": "svc_009",
+        "name": "BrightPath Education",
+        "type": "Education",
+        "city": "Nairobi",
+        "county": "Nairobi",
+        "accessibility_rating": 4.7,
+        "features": [
+            "braille_materials",
+            "screen_reader_compatible",
+            "wheelchair_accessible",
+            "one_on_one_support"
+        ],
+        "address": "Karen, Nairobi",
+        "contact": "+254 708 901 234",
+        "description": "Inclusive education programs with personalized learning support."
+    },
+    {
+        "id": "svc_010",
+        "name": "Community Health Plus",
+        "type": "Healthcare",
+        "city": "Nakuru",
+        "county": "Nakuru",
+        "accessibility_rating": 4.3,
+        "features": [
+            "wheelchair_accessible",
+            "sign_language_support",
+            "home_visits_available"
+        ],
+        "address": "Kenyatta Avenue, Nakuru Town",
+        "contact": "+254 709 012 345",
+        "description": "Community-focused healthcare with accessibility features and home visit services."
+    }
+]

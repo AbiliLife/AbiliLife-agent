@@ -1,0 +1,5 @@
+# Core ADK dependencies
+google-adk>=1.16.0
+
+# Environment management
+python-dotenv>=1.0.0
